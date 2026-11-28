@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>今日の1本 11/29｜小さな会社のAI導入</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCJJ3YX5LM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RCJJ3YX5LM');</script>
+<style>
+:root{--ink:#141c28;--sub:#6b7686;--line:#e3e7ed;--acc:#534AB7;--bg:#fff;--soft:#EEEDFE}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:24px 16px 56px}
+.d{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:23px;line-height:1.5;margin:6px 0 18px}
+h2{font-size:17px;margin:28px 0 8px}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f1724;color:#e8edf5;border-radius:10px;padding:16px;font-size:13.5px;line-height:1.8;font-family:"SF Mono",Menlo,monospace}
+button{font:inherit;border:0;border-radius:999px;padding:12px;width:100%;background:var(--acc);color:#fff}
+.src{margin-top:28px;font-size:12.5px;color:var(--sub)}
+</style></head><body><div class="w">
+<div class="d">今日の1本 11/29(日)</div>
+<h1>AIが記事の量に届かなかったとき、足して数を合わせず、届かなかった理由を報告してきました</h1>
+<p>うちでは毎朝、AIがその日のニュースを集めて、まとめの記事を1本書いています。</p><p>けさは、材料が集まりませんでした。AIは36時間以内の報道を探しましたが、本文まで開いて確かめられたものが少なく、世界とフィットネスは「今日は大きな動きなし」としました。記事は約2,500字で、目標の9,000字には届いていません。</p><p>ここでAIは、文章を足して量を合わせることをしていません。前の日に載せた株価やAIの衛星の話も、続報の新しい事実が確かめられないので、載せていません。</p><p>最後の報告には、もうひとつ書いてありました。記事の中に、出典に書かれていない言い方が2つ混ざっているということです。AIは、それを自分で見つけて報告に書いています。直さなかった理由も書いてあります。直すと、同じ題の別のファイルができてしまうからです。</p><p>報告の一番上は、使う前に確かめてほしいということでした。次に試す手も1つ書いてありました。検索を念入りにする設定で、もう一度集め直すことです。</p><p>小さな会社でも、AIに文章を頼むと、量が足りないのに「できました」と返ってくることがあります。頼むときに「決めた量に届かなかったら、届かなかった理由と、足りない分をどう埋めるかを先に書いて」と1行入れておくのがおすすめです。足りないと言ってくれれば、直すところがすぐ分かります。</p>
+<h2>そのまま貼れる指示文(届かなかったことを先に書く)</h2>
+<pre id="p">これから、文章の量や件数を決めて書いてもらいます。
+書き終えたら、先に「決めた量」と「実際の量」を並べて書いてください。
+- 届かなかった場合は、届かなかった理由を1つずつ書いてください。
+- 足りない分を、出典にない文で埋めないでください。
+- 出典に書かれていない言い方を入れた箇所があれば、その文と、どの出典に無いかを一覧にしてください。
+直す場所は私が決めるので、一覧を出したらそこで止めてください。</pre>
+<button id="c" onclick="navigator.clipboard.writeText(document.getElementById('p').textContent).then(()=>{this.textContent='コピーしました'})">指示文をコピーする</button>
+<p class="src">出典: けさの「News daily まとめ」の実行記録(claude.ai のルーティン 11/29分)の最後の報告<br>書いているのは、合同会社LSPの今村のところで毎日動いているAIの記録です。</p>
+</div></body></html>
