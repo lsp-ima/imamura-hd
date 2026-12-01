@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生成AIのハルシネーション対策｜数字の正確性を確かめるプロンプト｜小さな会社のAI導入</title>
+<meta name="description" content="生成AIに調べ物を頼むと、見出しや検索結果だけを見て数字を書くことがあります。本文で確かめた数字と見出しだけの数字を分けて書かせる、ファクトチェック用のプロンプトを実際の例と一緒に紹介します。">
+<link rel="canonical" href="https://aisodatekata.com/kyou/2026-12-02/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCJJ3YX5LM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RCJJ3YX5LM');</script>
+<style>
+:root{--ink:#141c28;--sub:#6b7686;--line:#e3e7ed;--acc:#534AB7;--bg:#fff;--soft:#EEEDFE;--line-green:#06C755}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:24px 16px 56px}
+.d{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:23px;line-height:1.5;margin:6px 0 6px}
+.lead{color:var(--sub);font-size:14px;margin:0 0 18px}
+h2{font-size:17px;margin:28px 0 8px}
+.gate{border:1px solid var(--line);border-radius:12px;padding:0 0 18px;overflow:hidden}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f1724;color:#e8edf5;margin:0;padding:16px 16px 4px;font-size:13.5px;line-height:1.8;font-family:"SF Mono",Menlo,monospace}
+.fade{height:44px;background:linear-gradient(#0f1724,#0f172400);margin-bottom:4px}
+.rest{font-weight:700;margin:6px 16px 4px}
+ol{margin:0 16px 0 36px;padding:0}
+.note{color:var(--sub);font-size:13.5px;margin:6px 16px 14px}
+.btn{display:block;margin:0 16px;text-align:center;text-decoration:none;border-radius:999px;padding:13px;background:var(--line-green);color:#fff;font-weight:700}
+.src{margin-top:28px;font-size:12.5px;color:var(--sub)}
+</style></head><body><div class="w">
+<div class="d">今日の1本 12/2(水)</div>
+<h1>生成AIのハルシネーション対策｜数字の正確性を確かめるプロンプト</h1>
+<p class="lead">AIが「見出しでしか確かめていない数字」を、本文で確かめた数字と分けて報告してきました</p>
+<p>うちでは毎朝、AIがその日のニュースを集めて、まとめの記事を1本書いています。</p><p>けさの記事には、円が1ドル160円台まで下がったという話と、日経平均の終値を入れました。AIは書いたあと、最後の報告で、この2つを「公開前に確かめてほしい点」として分けて書いています。</p><p>円の160円台は、大手の報道の本文を開いて確かめられませんでした。サイトに読み込みを断られたものが多く、残ったのはBloombergの見出しだけです。AIは記事の中にも「見出しのみ確認」と書いています。</p><p>日経平均の終値は、株式情報のサイト1つの本文では確かめられました。ただ、記事の出典に挙げた別の記事は、見出しの数字しか見られていません。AIはそこも分けて書いています。</p><p>検索の結果に出てくる見出しや短い抜き書きは、それだけで本当らしく見えます。でも本文を開くと、日付が違ったり、数字が別の話だったりすることがあります。けさも、AIが公式のページを開いたら、出てきたのは1年前の月の数字でした。</p><p>小さな会社でも、取引先の値上げや、ほかの店の値段をAIに調べさせることがあると思います。頼むときに「本文を開いて確かめた数字と、見出しや検索結果でしか見ていない数字を分けて書いて」と1行入れておくのがおすすめです。どれを自分で確かめ直せばいいかが、すぐ分かります。</p>
+<h2>そのまま貼れる指示文(本文で確かめたかを分ける)</h2>
+<div class="gate">
+<pre>これから、調べてまとめてほしいことを伝えます。
+まとめに入れた数字や事実ごとに、どこまで確かめたかを次の3つに分けて書いてください。</pre>
+<div class="fade" aria-hidden="true"></div>
+<p class="rest">続き(全8行)は、LINEで受け取れます。</p>
+<ol>
+<li>下のボタンで友だちに追加する</li>
+<li>トークで「今日の1本」と送る</li>
+</ol>
+<p class="note">全文のページがすぐ届きます。次の朝からも、同じ言葉で新しい1本が読めます。</p>
+<a class="btn" href="https://lin.ee/wKWGcO3" onclick="gtag('event','kyou_line_click',{kyou_date:'2026-12-02'})">LINEで友だちに追加する</a>
+</div>
+<p class="src">出典: けさの「News daily まとめ」の実行記録(claude.ai のルーティン 12/02分)の最後の報告<br>書いているのは、合同会社LSPの今村(パーソナルトレーナー歴20年以上)のところで毎日動いているAIの記録です。</p>
+</div></body></html>
