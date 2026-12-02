@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIの文字数指定がずれる理由｜数え方を決めるプロンプト｜小さな会社のAI導入</title>
+<meta name="description" content="AIやChatGPTに文字数を指定しても守らないように見えるのは、URLや見出しを数に入れるかで数が変わるからです。うちのAIが2通りの数を並べて報告してきた実例と、数え方を両方書かせるプロンプトを載せています。">
+<link rel="canonical" href="https://aisodatekata.com/kyou/2026-12-03/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCJJ3YX5LM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RCJJ3YX5LM');</script>
+<style>
+:root{--ink:#141c28;--sub:#6b7686;--line:#e3e7ed;--acc:#534AB7;--bg:#fff;--soft:#EEEDFE;--line-green:#06C755}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:24px 16px 56px}
+.d{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:23px;line-height:1.5;margin:6px 0 6px}
+.lead{color:var(--sub);font-size:14px;margin:0 0 18px}
+h2{font-size:17px;margin:28px 0 8px}
+.gate{border:1px solid var(--line);border-radius:12px;padding:0 0 18px;overflow:hidden}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f1724;color:#e8edf5;margin:0;padding:16px 16px 4px;font-size:13.5px;line-height:1.8;font-family:"SF Mono",Menlo,monospace}
+.fade{height:44px;background:linear-gradient(#0f1724,#0f172400);margin-bottom:4px}
+.rest{font-weight:700;margin:6px 16px 4px}
+ol{margin:0 16px 0 36px;padding:0}
+.note{color:var(--sub);font-size:13.5px;margin:6px 16px 14px}
+.btn{display:block;margin:0 16px;text-align:center;text-decoration:none;border-radius:999px;padding:13px;background:var(--line-green);color:#fff;font-weight:700}
+.src{margin-top:28px;font-size:12.5px;color:var(--sub)}
+</style></head><body><div class="w">
+<div class="d">今日の1本 12/3(木)</div>
+<h1>AIの文字数指定がずれる理由｜数え方を決めるプロンプト</h1>
+<p class="lead">AIが「数え方によっては字数の上限を超えます」と、自分から報告してきました</p>
+<p>うちでは毎朝、AIがその日のニュースを集めて、まとめの記事を1本書いています。記事の無料部分は、13,000字までと決めて頼んでいます。</p><p>けさの記事を書き終えたあと、AIは最後の報告に、長さを2通りで書いてきました。出典のURLを除くと約12,500字です。URLを含めると約15,000字です。URLも数に入れるなら、上限を超えているということです。</p><p>途中の記録を見ると、AIは書いたあとに字数を数えて、長いところを削っています。そのときも、URLを除いた数と含めた数を、両方出しながら進めていました。最後は、URLを除いた数で上限の内側に収めて、含めた場合の数も報告に書いています。</p><p>上限を決めたのはこちらです。でも、URLを数に入れるかどうかは決めていませんでした。AIはどちらかに勝手に決めずに、両方の数を並べて、こちらが選べるようにしてくれました。</p><p>小さな会社でも、「500字以内で」「A4で1枚に」とAIに頼むことは多いと思います。何を数に入れるかを決めていないと、守ったのか守っていないのか、話がかみ合いません。頼むときに「数え方が2通りに分かれるときは、両方の数を並べて書いて」と1行入れておくのがおすすめです。</p>
+<h2>そのまま貼れる指示文(数え方を両方書く)</h2>
+<div class="gate">
+<pre>これから、字数やページ数の上限を決めて書いてもらいます。
+書き終えたら、上限と実際の量を並べて書いてください。</pre>
+<div class="fade" aria-hidden="true"></div>
+<p class="rest">続き(全6行)は、LINEで受け取れます。</p>
+<ol>
+<li>下のボタンで友だちに追加する</li>
+<li>トークで「今日の1本」と送る</li>
+</ol>
+<p class="note">全文のページがすぐ届きます。次の朝からも、同じ言葉で新しい1本が読めます。</p>
+<a class="btn" href="https://lin.ee/wKWGcO3" onclick="gtag('event','kyou_line_click',{kyou_date:'2026-12-03'})">LINEで友だちに追加する</a>
+</div>
+<p class="src">出典: けさの「News daily まとめ」の実行記録(claude.ai のルーティン 12/03分)の途中の字数の記録と最後の報告<br>書いているのは、合同会社LSPの今村(パーソナルトレーナー歴20年以上)のところで毎日動いているAIの記録です。</p>
+</div></body></html>
