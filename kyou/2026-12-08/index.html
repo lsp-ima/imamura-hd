@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChatGPTのタスク機能が動かない日に気づく｜定期実行のプロンプト｜小さな会社のAI導入</title>
+<meta name="description" content="ChatGPTやClaudeの定期実行で日報や集計を毎日AIにまかせると、止まった日に気づけません。前の回の分が残っているかを最初に確かめさせる、そのまま貼れるプロンプトです。">
+<link rel="canonical" href="https://aisodatekata.com/kyou/2026-12-08/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCJJ3YX5LM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RCJJ3YX5LM');</script>
+<style>
+:root{--ink:#141c28;--sub:#6b7686;--line:#e3e7ed;--acc:#534AB7;--bg:#fff;--soft:#EEEDFE;--line-green:#06C755}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:24px 16px 56px}
+.d{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:23px;line-height:1.5;margin:6px 0 6px}
+.lead{color:var(--sub);font-size:14px;margin:0 0 18px}
+h2{font-size:17px;margin:28px 0 8px}
+.gate{border:1px solid var(--line);border-radius:12px;padding:0 0 18px;overflow:hidden}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f1724;color:#e8edf5;margin:0;padding:16px 16px 4px;font-size:13.5px;line-height:1.8;font-family:"SF Mono",Menlo,monospace}
+.fade{height:44px;background:linear-gradient(#0f1724,#0f172400);margin-bottom:4px}
+.rest{font-weight:700;margin:6px 16px 4px}
+ol{margin:0 16px 0 36px;padding:0}
+.note{color:var(--sub);font-size:13.5px;margin:6px 16px 14px}
+.btn{display:block;margin:0 16px;text-align:center;text-decoration:none;border-radius:999px;padding:13px;background:var(--line-green);color:#fff;font-weight:700}
+.src{margin-top:28px;font-size:12.5px;color:var(--sub)}
+</style></head><body><div class="w">
+<div class="d">今日の1本 12/8(火)</div>
+<h1>ChatGPTのタスク機能が動かない日に気づく｜定期実行のプロンプト</h1>
+<p class="lead">AIが「きのうの分が保存されていません」と、報告の最初に書いてきました</p>
+<p>うちでは毎朝、AIがその日のニュースを集めて、まとめの記事を1本書いています。書いた記事は、決まったフォルダに保存させています。</p><p>けさの報告は、今日の記事の話より先に「12月7日の記事がフォルダにありません」という一文から始まっていました。フォルダの中で今日の1つ前にあるのは12月6日の記事で、きのうの実行が保存されなかったように見える、と書いています。原因はここからは分からなかった、とも添えていました。</p><p>AIがフォルダを見たのは、きのうの題と同じ書き出しや同じ話題にしないためです。その確認のついでに、1日分が抜けていることに気づいて、報告に書いてきました。</p><p>あとでルーティンの実行の一覧を見ると、12月7日の朝の分は1行も残っていませんでした。記事が書けなかったのではなく、その朝は動いた形跡が無かったことになります。</p><p>毎日まわしている仕事は、止まった日に誰も気づかないのがいちばん困ります。動いた日の報告は届きますが、動かなかった日には何も届かないからです。</p><p>小さな会社でも、日報のまとめや予約の集計、請求書の作成などを毎日AIにまかせることがあると思います。頼むときに「始める前に、前の回の分がちゃんと残っているかを見て、抜けていたら最初に書いて」と1行入れておくのがおすすめです。止まった日のことを、次の日のAIが教えてくれます。</p>
+<h2>そのまま貼れる指示文(前の回が抜けていないか確かめる)</h2>
+<div class="gate">
+<pre>これから、毎日くり返している作業をお願いします。
+作業を始める前に、次の2つを確かめてください。</pre>
+<div class="fade" aria-hidden="true"></div>
+<p class="rest">続き(全7行)は、LINEで受け取れます。</p>
+<ol>
+<li>下のボタンで友だちに追加する</li>
+<li>トークで「今日の1本」と送る</li>
+</ol>
+<p class="note">全文のページがすぐ届きます。次の朝からも、同じ言葉で新しい1本が読めます。</p>
+<a class="btn" href="https://lin.ee/wKWGcO3" onclick="gtag('event','kyou_line_click',{kyou_date:'2026-12-08'})">LINEで友だちに追加する</a>
+</div>
+<p class="src">出典: けさの「News daily まとめ」の実行記録(claude.ai のルーティン 12/08分)の最後の報告と、同じルーティンの実行一覧<br>書いているのは、合同会社LSPの今村(パーソナルトレーナー歴20年以上)のところで毎日動いているAIの記録です。</p>
+</div></body></html>

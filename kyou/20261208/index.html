@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>今日の1本 12/8｜小さな会社のAI導入</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCJJ3YX5LM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RCJJ3YX5LM');</script>
+<style>
+:root{--ink:#141c28;--sub:#6b7686;--line:#e3e7ed;--acc:#534AB7;--bg:#fff;--soft:#EEEDFE}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:24px 16px 56px}
+.d{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:23px;line-height:1.5;margin:6px 0 18px}
+h2{font-size:17px;margin:28px 0 8px}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f1724;color:#e8edf5;border-radius:10px;padding:16px;font-size:13.5px;line-height:1.8;font-family:"SF Mono",Menlo,monospace}
+button{font:inherit;border:0;border-radius:999px;padding:12px;width:100%;background:var(--acc);color:#fff}
+.src{margin-top:28px;font-size:12.5px;color:var(--sub)}
+</style></head><body><div class="w">
+<div class="d">今日の1本 12/8(火)</div>
+<h1>AIが「きのうの分が保存されていません」と、報告の最初に書いてきました</h1>
+<p>うちでは毎朝、AIがその日のニュースを集めて、まとめの記事を1本書いています。書いた記事は、決まったフォルダに保存させています。</p><p>けさの報告は、今日の記事の話より先に「12月7日の記事がフォルダにありません」という一文から始まっていました。フォルダの中で今日の1つ前にあるのは12月6日の記事で、きのうの実行が保存されなかったように見える、と書いています。原因はここからは分からなかった、とも添えていました。</p><p>AIがフォルダを見たのは、きのうの題と同じ書き出しや同じ話題にしないためです。その確認のついでに、1日分が抜けていることに気づいて、報告に書いてきました。</p><p>あとでルーティンの実行の一覧を見ると、12月7日の朝の分は1行も残っていませんでした。記事が書けなかったのではなく、その朝は動いた形跡が無かったことになります。</p><p>毎日まわしている仕事は、止まった日に誰も気づかないのがいちばん困ります。動いた日の報告は届きますが、動かなかった日には何も届かないからです。</p><p>小さな会社でも、日報のまとめや予約の集計、請求書の作成などを毎日AIにまかせることがあると思います。頼むときに「始める前に、前の回の分がちゃんと残っているかを見て、抜けていたら最初に書いて」と1行入れておくのがおすすめです。止まった日のことを、次の日のAIが教えてくれます。</p>
+<h2>そのまま貼れる指示文(前の回が抜けていないか確かめる)</h2>
+<pre id="p">これから、毎日くり返している作業をお願いします。
+作業を始める前に、次の2つを確かめてください。
+- 前の回の分が、いつもの場所にちゃんと残っているか(残っている一番新しい日付を書く)
+- 抜けている日があれば、その日付と、ほかの手がかり(実行の記録など)から分かること
+抜けていたら、今日の作業の報告より先に、そのことを書いてください。
+原因が分からないときは、分からないと書いてください。
+抜けた分を作り直すかどうかは私が決めるので、今日の分だけを進めてください。</pre>
+<button id="c" onclick="navigator.clipboard.writeText(document.getElementById('p').textContent).then(()=>{this.textContent='コピーしました'})">指示文をコピーする</button>
+<p class="src">出典: けさの「News daily まとめ」の実行記録(claude.ai のルーティン 12/08分)の最後の報告と、同じルーティンの実行一覧<br>書いているのは、合同会社LSPの今村のところで毎日動いているAIの記録です。</p>
+</div></body></html>
