@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>今日の1本 12/9｜小さな会社のAI導入</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCJJ3YX5LM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RCJJ3YX5LM');</script>
+<style>
+:root{--ink:#141c28;--sub:#6b7686;--line:#e3e7ed;--acc:#534AB7;--bg:#fff;--soft:#EEEDFE}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:24px 16px 56px}
+.d{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:23px;line-height:1.5;margin:6px 0 18px}
+h2{font-size:17px;margin:28px 0 8px}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f1724;color:#e8edf5;border-radius:10px;padding:16px;font-size:13.5px;line-height:1.8;font-family:"SF Mono",Menlo,monospace}
+button{font:inherit;border:0;border-radius:999px;padding:12px;width:100%;background:var(--acc);color:#fff}
+.src{margin-top:28px;font-size:12.5px;color:var(--sub)}
+</style></head><body><div class="w">
+<div class="d">今日の1本 12/9(水)</div>
+<h1>AIが保存したあとに読み返して、言葉の重なりを見つけて直してきました</h1>
+<p>うちでは毎朝、AIがその日のニュースを集めて、まとめの記事を1本書いています。書いた記事は、決まったフォルダに保存させています。</p><p>けさ、AIは記事を書き終えたあと、記事の中の言い方を1か所変えました。「利用規約の変更点の要約」という言い方を「使っているAIの道具と規約の確認表」に、記事の全体でまとめて置き換えたのです。</p><p>そのまま保存したあと、AIは保存したものを開いて読み返しました。すると、記事の最初にある「この記事で読めるもの」の1行が「AIの道具の使っているAIの道具と…」となっていました。もとの文の前にあった言葉と、新しい言い方がつながって、同じ言葉が2回続いてしまったのです。</p><p>AIはその1行を直して、最初に保存した版はゴミ箱に移し、直した版を保存し直しました。最後の報告には「作り直したこと」として、何が重なっていたかと、どう直したかを書いてきました。</p><p>まとめて置き換えるのは早くて便利です。でも、置き換えた先の文の前後までは見ていません。今回も、置き換えた本人のAIが、読み返すまで気づいていませんでした。</p><p>小さな会社でも、見積書のひな形の社名や、商品の名前の言い方を、AIにまとめて書き換えさせることがあると思います。頼むときに「書き換えたら、書き換えた所を前後の文ごと読み返して、変な所があれば直してから報告して」と1行入れておくのがおすすめです。</p>
+<h2>そのまま貼れる指示文(書き換えたあとに読み返す)</h2>
+<pre id="p">これから、文書の中の言葉をまとめて書き換えてほしいことを伝えます。
+書き換えが終わったら、次の2つをしてから報告してください。
+- 書き換えた所を、前後の文ごと1か所ずつ読み返す(同じ言葉が続いていないか、文がつながっているか)
+- おかしな所があれば直して、どこを・どう直したかを一覧にする
+書き換えた所の数と、読み返した所の数も書いてください。
+直し方に迷った所は、直さずに一覧に出して、そこで止めてください。</pre>
+<button id="c" onclick="navigator.clipboard.writeText(document.getElementById('p').textContent).then(()=>{this.textContent='コピーしました'})">指示文をコピーする</button>
+<p class="src">出典: けさの「News daily まとめ」の実行記録(claude.ai のルーティン 12/09分)の作業の流れと最後の報告「作り直したこと」<br>書いているのは、合同会社LSPの今村のところで毎日動いているAIの記録です。</p>
+</div></body></html>
