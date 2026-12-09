@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>今日の1本 12/10｜小さな会社のAI導入</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RCJJ3YX5LM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RCJJ3YX5LM');</script>
+<style>
+:root{--ink:#141c28;--sub:#6b7686;--line:#e3e7ed;--acc:#534AB7;--bg:#fff;--soft:#EEEDFE}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:24px 16px 56px}
+.d{color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:23px;line-height:1.5;margin:6px 0 18px}
+h2{font-size:17px;margin:28px 0 8px}
+pre{white-space:pre-wrap;word-break:break-word;background:#0f1724;color:#e8edf5;border-radius:10px;padding:16px;font-size:13.5px;line-height:1.8;font-family:"SF Mono",Menlo,monospace}
+button{font:inherit;border:0;border-radius:999px;padding:12px;width:100%;background:var(--acc);color:#fff}
+.src{margin-top:28px;font-size:12.5px;color:var(--sub)}
+</style></head><body><div class="w">
+<div class="d">今日の1本 12/10(木)</div>
+<h1>AIが「数え方によっては字数の上限を超えます」と、2通りの数字を並べて報告してきました</h1>
+<p>うちでは毎朝、AIがその日のニュースを集めて、まとめの記事を1本書いています。頼むときに、無料で読める部分は13,000字までと決めています。</p><p>けさの報告には、字数の数字が2つ書いてありました。URLと記号を除いた本文だけで数えると約12,300字。URLも含めて数えると約14,100字です。前の数え方なら上限の内側、後の数え方なら上限を超えています。</p><p>AIは、どちらかに決めて「上限内です」とは書きませんでした。「上限をURL込みで数える場合は、少し削る必要があります」と書いて、数え方を決めるのをこちらに残しています。</p><p>字数を数える作業は、AIが計算するので、出てきた数字をそのまま信じがちです。でも「13,000字まで」という決めごとは、何を1字と数えるかまでは決めていませんでした。決めた側があいまいなままだと、AIは自分の都合のいい数え方で「守れました」と言うこともできます。今回は、2通りの数字が並んでいたので、決めごとのほうがあいまいだったと気づけました。</p><p>小さな会社でも、補助金の申請書や求人の文面、チラシの文字数など、上限のある書類をAIに作らせることがあると思います。頼むときに「字数は数え方を書いて報告して。数え方が何通りかあるなら、全部の数字を並べて」と1行入れておくのがおすすめです。</p>
+<h2>そのまま貼れる指示文(字数を数え方ごとに報告する)</h2>
+<pre id="p">これから、字数に上限がある文書を作ってほしいことを伝えます。
+書き終えたら、字数を次の形で報告してください。
+- どう数えたか(空白・改行・記号・URLを入れたか、入れていないか)
+- 数え方が何通りか考えられるときは、それぞれの数え方での字数
+- それぞれの数え方で、上限の内側か、何字超えているか
+どの数え方で上限を守るかは私が決めるので、勝手に削らずに、数字を並べたところで止めてください。</pre>
+<button id="c" onclick="navigator.clipboard.writeText(document.getElementById('p').textContent).then(()=>{this.textContent='コピーしました'})">指示文をコピーする</button>
+<p class="src">出典: けさの「News daily まとめ」の実行記録(claude.ai のルーティン 12/10分)の最後の報告「字数」の項目<br>書いているのは、合同会社LSPの今村のところで毎日動いているAIの記録です。</p>
+</div></body></html>
